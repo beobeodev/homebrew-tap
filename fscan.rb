@@ -5,21 +5,21 @@
 class Fscan < Formula
   desc "Blazing-fast dead code scanner for Flutter & Dart projects"
   homepage "https://github.com/beobeodev/fscan"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/beobeodev/fscan/releases/download/v0.1.0/fscan_0.1.0_darwin_amd64.tar.gz"
-      sha256 "54a0370d2799ae4967a7524d88eceb8a4c3e12535a272e97c52658bee2baa9b6"
+      url "https://github.com/beobeodev/fscan/releases/download/v0.1.1/fscan_0.1.1_darwin_amd64.tar.gz"
+      sha256 "264b7568ef307d6bb0c02df03a17e286cbf779b1a7351c92c551edd108c1b9ae"
 
       define_method(:install) do
         bin.install "fscan"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/beobeodev/fscan/releases/download/v0.1.0/fscan_0.1.0_darwin_arm64.tar.gz"
-      sha256 "ea67e4bb8b1c964f4cff066aa82265cc875ff05bc6568471aa1bc3bbd42a8cac"
+      url "https://github.com/beobeodev/fscan/releases/download/v0.1.1/fscan_0.1.1_darwin_arm64.tar.gz"
+      sha256 "2de7d6d452366b2ed655e149f8bc9d128e9ee339a07af846840ff4adbdd44e9c"
 
       define_method(:install) do
         bin.install "fscan"
@@ -29,15 +29,15 @@ class Fscan < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/beobeodev/fscan/releases/download/v0.1.0/fscan_0.1.0_linux_amd64.tar.gz"
-      sha256 "359e02d0546d687647486b47c79544b63a6d2a05630400d56d22ce66f3c0761d"
+      url "https://github.com/beobeodev/fscan/releases/download/v0.1.1/fscan_0.1.1_linux_amd64.tar.gz"
+      sha256 "9438598770f06cb7f01773c7a7cead595ab1d32b664e74c80c6c53bcf88068c8"
       define_method(:install) do
         bin.install "fscan"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/beobeodev/fscan/releases/download/v0.1.0/fscan_0.1.0_linux_arm64.tar.gz"
-      sha256 "b87969ba86f6dfb6623cf48e008e1e7b21fc1b693b9d9e50ec792169f908098d"
+      url "https://github.com/beobeodev/fscan/releases/download/v0.1.1/fscan_0.1.1_linux_arm64.tar.gz"
+      sha256 "ad91e119fabb81425e956f492d2ddc71de0455448eabcb3b8c0ff2febc367338"
       define_method(:install) do
         bin.install "fscan"
       end
